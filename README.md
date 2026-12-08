@@ -11,7 +11,7 @@ This application allows you to manage your Riot Games accounts and quickly launc
 
 ## Screenshot
 
-<img width="792" height="514" alt="{55F8669F-5C6A-419F-B593-5FEA0AD10BB5}" src="https://github.com/user-attachments/assets/6ef0a700-934b-4d86-96d0-048dde578720" />
+<img width="800" height="500" alt="Riot Account Manager carousel" src="docs/screenshot.png" />
 
 
 ## Installation
