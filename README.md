@@ -16,22 +16,15 @@ This application allows you to manage your Riot Games accounts and quickly launc
 
 ## Installation
 
-1. Make sure you have Python installed (version 3.8 or higher) on Windows
-2. Install the required packages using pip:
+1. Download this project (green **Code** button → **Download ZIP**, then extract it) or clone it.
+2. Double-click **`installer.bat`**.
+   - It installs Python automatically if it is missing (via winget, or from python.org as a fallback).
+   - It then installs all the required Python packages.
+3. Double-click **`run.bat`** to start the application.
 
-   ```bash
-   pip install customtkinter CTkToolTip opgg.py requests pillow cachetools psutil pyautogui pygetwindow pyperclip pywinstyles pywin32 opencv-python
-   ```
+> If the installer says Python is still not accessible after installing it, close the window and run `installer.bat` again.
 
-3. Clone or download this project to your computer.
-
-4. To change background, replace `assets/background.jpg` (800x500)
-
-5. Run the application:
-
-   ```bash
-   python main.py
-   ```
+To change the background, replace `assets/background.jpg` (800x500).
 
 ## Usage
 
